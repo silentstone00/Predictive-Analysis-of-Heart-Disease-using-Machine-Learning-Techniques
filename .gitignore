@@ -1,8 +1,12 @@
+# Python virtual environment
 venv/
-env/
-ENV/
-*.pyc
+.env/.venv/env/.virtualenv/
+# Python cache
 __pycache__/
-.env
-*.db
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
 .DS_Store
